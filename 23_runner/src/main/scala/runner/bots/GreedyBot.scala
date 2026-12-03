@@ -2,11 +2,6 @@ package runner.bots
 
 import runner.*
 
-/**
- * Жадібний збирач монет: серед безпечних дій на найближчому зрізі (t+1) вибирає ту,
- * що дає найбільше монет зараз; за рівності - монети на зрізі t+2 з тією ж смугою
- * (дрібний бонус), далі порядок Physics.actions. Самогубні дії ніколи не обирає.
- */
 class GreedyBot(seed: Long = 101L) extends CyberBot:
 
   override def name: String = "GreedyBot"

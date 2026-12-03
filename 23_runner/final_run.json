@@ -2,12 +2,12 @@
   "botName": "MajorityEnsembleBot",
   "mode": "Benchmark",
   "seed": 2026,
-  "totalTicks": 383,
-  "distance": 383,
-  "score": 1783,
-  "coinsCollected": 71,
-  "timeoutsCount": 11,
-  "deathReason": "Hit chest-level obstacle at (Right, Height.Mid). Required Duck or Jump, but was Running.",
+  "totalTicks": 379,
+  "distance": 379,
+  "score": 1609,
+  "coinsCollected": 63,
+  "timeoutsCount": 4,
+  "deathReason": "Hit chest-level obstacle at (Left, Height.Mid). Required Duck or Jump, but was Running.",
   "ticks": [
     {
       "tick": 0,
@@ -17,7 +17,7 @@
       "alive": true,
       "score": 1,
       "distance": 0,
-      "responseTimeUs": 40286,
+      "responseTimeUs": 41783,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -45,7 +45,7 @@
       "alive": true,
       "score": 2,
       "distance": 1,
-      "responseTimeUs": 1473,
+      "responseTimeUs": 1855,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -73,7 +73,7 @@
       "alive": true,
       "score": 3,
       "distance": 2,
-      "responseTimeUs": 1151,
+      "responseTimeUs": 1518,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -101,7 +101,7 @@
       "alive": true,
       "score": 4,
       "distance": 3,
-      "responseTimeUs": 1401,
+      "responseTimeUs": 1326,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -129,7 +129,7 @@
       "alive": true,
       "score": 5,
       "distance": 4,
-      "responseTimeUs": 840,
+      "responseTimeUs": 1180,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -157,7 +157,7 @@
       "alive": true,
       "score": 6,
       "distance": 5,
-      "responseTimeUs": 797,
+      "responseTimeUs": 18690,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -185,7 +185,7 @@
       "alive": true,
       "score": 7,
       "distance": 6,
-      "responseTimeUs": 1100,
+      "responseTimeUs": 8759,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -213,7 +213,7 @@
       "alive": true,
       "score": 18,
       "distance": 7,
-      "responseTimeUs": 617,
+      "responseTimeUs": 6715,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -241,7 +241,7 @@
       "alive": true,
       "score": 19,
       "distance": 8,
-      "responseTimeUs": 565,
+      "responseTimeUs": 4447,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -269,7 +269,7 @@
       "alive": true,
       "score": 20,
       "distance": 9,
-      "responseTimeUs": 561,
+      "responseTimeUs": 3518,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -297,7 +297,7 @@
       "alive": true,
       "score": 21,
       "distance": 10,
-      "responseTimeUs": 523,
+      "responseTimeUs": 3300,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -325,7 +325,7 @@
       "alive": true,
       "score": 32,
       "distance": 11,
-      "responseTimeUs": 569,
+      "responseTimeUs": 2985,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -353,7 +353,7 @@
       "alive": true,
       "score": 33,
       "distance": 12,
-      "responseTimeUs": 552,
+      "responseTimeUs": 3005,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -381,7 +381,7 @@
       "alive": true,
       "score": 34,
       "distance": 13,
-      "responseTimeUs": 418,
+      "responseTimeUs": 3076,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -409,7 +409,7 @@
       "alive": true,
       "score": 35,
       "distance": 14,
-      "responseTimeUs": 562,
+      "responseTimeUs": 2380,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -437,7 +437,7 @@
       "alive": true,
       "score": 36,
       "distance": 15,
-      "responseTimeUs": 437,
+      "responseTimeUs": 2752,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -465,7 +465,7 @@
       "alive": true,
       "score": 57,
       "distance": 16,
-      "responseTimeUs": 544,
+      "responseTimeUs": 2363,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -493,7 +493,7 @@
       "alive": true,
       "score": 58,
       "distance": 17,
-      "responseTimeUs": 443,
+      "responseTimeUs": 2584,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -521,7 +521,7 @@
       "alive": true,
       "score": 59,
       "distance": 18,
-      "responseTimeUs": 439,
+      "responseTimeUs": 2424,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -549,7 +549,7 @@
       "alive": true,
       "score": 60,
       "distance": 19,
-      "responseTimeUs": 416,
+      "responseTimeUs": 2154,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -577,7 +577,7 @@
       "alive": true,
       "score": 61,
       "distance": 20,
-      "responseTimeUs": 532,
+      "responseTimeUs": 1961,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -605,7 +605,7 @@
       "alive": true,
       "score": 62,
       "distance": 21,
-      "responseTimeUs": 392,
+      "responseTimeUs": 1910,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -633,7 +633,7 @@
       "alive": true,
       "score": 63,
       "distance": 22,
-      "responseTimeUs": 397,
+      "responseTimeUs": 2000,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -661,7 +661,7 @@
       "alive": true,
       "score": 84,
       "distance": 23,
-      "responseTimeUs": 352,
+      "responseTimeUs": 1797,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -689,7 +689,7 @@
       "alive": true,
       "score": 85,
       "distance": 24,
-      "responseTimeUs": 334,
+      "responseTimeUs": 1699,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -717,7 +717,7 @@
       "alive": true,
       "score": 86,
       "distance": 25,
-      "responseTimeUs": 350,
+      "responseTimeUs": 1858,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -745,7 +745,7 @@
       "alive": true,
       "score": 87,
       "distance": 26,
-      "responseTimeUs": 326,
+      "responseTimeUs": 1667,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -773,7 +773,7 @@
       "alive": true,
       "score": 88,
       "distance": 27,
-      "responseTimeUs": 339,
+      "responseTimeUs": 1754,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -801,7 +801,7 @@
       "alive": true,
       "score": 89,
       "distance": 28,
-      "responseTimeUs": 360,
+      "responseTimeUs": 1839,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -829,7 +829,7 @@
       "alive": true,
       "score": 90,
       "distance": 29,
-      "responseTimeUs": 315,
+      "responseTimeUs": 1581,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -857,7 +857,7 @@
       "alive": true,
       "score": 91,
       "distance": 30,
-      "responseTimeUs": 296,
+      "responseTimeUs": 1454,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -885,7 +885,7 @@
       "alive": true,
       "score": 92,
       "distance": 31,
-      "responseTimeUs": 374,
+      "responseTimeUs": 1520,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -913,7 +913,7 @@
       "alive": true,
       "score": 93,
       "distance": 32,
-      "responseTimeUs": 320,
+      "responseTimeUs": 1450,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -941,7 +941,7 @@
       "alive": true,
       "score": 94,
       "distance": 33,
-      "responseTimeUs": 329,
+      "responseTimeUs": 1448,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -969,7 +969,7 @@
       "alive": true,
       "score": 95,
       "distance": 34,
-      "responseTimeUs": 358,
+      "responseTimeUs": 1671,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -997,7 +997,7 @@
       "alive": true,
       "score": 96,
       "distance": 35,
-      "responseTimeUs": 342,
+      "responseTimeUs": 2101,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1025,7 +1025,7 @@
       "alive": true,
       "score": 117,
       "distance": 36,
-      "responseTimeUs": 321,
+      "responseTimeUs": 1311,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1053,7 +1053,7 @@
       "alive": true,
       "score": 148,
       "distance": 37,
-      "responseTimeUs": 277,
+      "responseTimeUs": 1245,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1081,7 +1081,7 @@
       "alive": true,
       "score": 149,
       "distance": 38,
-      "responseTimeUs": 295,
+      "responseTimeUs": 1325,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1109,7 +1109,7 @@
       "alive": true,
       "score": 170,
       "distance": 39,
-      "responseTimeUs": 276,
+      "responseTimeUs": 1371,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1137,7 +1137,7 @@
       "alive": true,
       "score": 171,
       "distance": 40,
-      "responseTimeUs": 259,
+      "responseTimeUs": 1196,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1165,7 +1165,7 @@
       "alive": true,
       "score": 172,
       "distance": 41,
-      "responseTimeUs": 268,
+      "responseTimeUs": 1198,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1193,7 +1193,7 @@
       "alive": true,
       "score": 173,
       "distance": 42,
-      "responseTimeUs": 2038,
+      "responseTimeUs": 1101,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1221,7 +1221,7 @@
       "alive": true,
       "score": 174,
       "distance": 43,
-      "responseTimeUs": 310,
+      "responseTimeUs": 1254,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1249,7 +1249,7 @@
       "alive": true,
       "score": 175,
       "distance": 44,
-      "responseTimeUs": 309,
+      "responseTimeUs": 2382,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1277,7 +1277,7 @@
       "alive": true,
       "score": 176,
       "distance": 45,
-      "responseTimeUs": 381,
+      "responseTimeUs": 990,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1305,7 +1305,7 @@
       "alive": true,
       "score": 177,
       "distance": 46,
-      "responseTimeUs": 308,
+      "responseTimeUs": 1009,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1333,7 +1333,7 @@
       "alive": true,
       "score": 208,
       "distance": 47,
-      "responseTimeUs": 291,
+      "responseTimeUs": 1220,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1361,7 +1361,7 @@
       "alive": true,
       "score": 209,
       "distance": 48,
-      "responseTimeUs": 260,
+      "responseTimeUs": 1275,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1389,7 +1389,7 @@
       "alive": true,
       "score": 210,
       "distance": 49,
-      "responseTimeUs": 285,
+      "responseTimeUs": 932,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1417,7 +1417,7 @@
       "alive": true,
       "score": 211,
       "distance": 50,
-      "responseTimeUs": 282,
+      "responseTimeUs": 952,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1445,7 +1445,7 @@
       "alive": true,
       "score": 212,
       "distance": 51,
-      "responseTimeUs": 305,
+      "responseTimeUs": 1488,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1473,7 +1473,7 @@
       "alive": true,
       "score": 213,
       "distance": 52,
-      "responseTimeUs": 267,
+      "responseTimeUs": 935,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1501,7 +1501,7 @@
       "alive": true,
       "score": 214,
       "distance": 53,
-      "responseTimeUs": 253,
+      "responseTimeUs": 916,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1529,7 +1529,7 @@
       "alive": true,
       "score": 215,
       "distance": 54,
-      "responseTimeUs": 283,
+      "responseTimeUs": 902,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1557,7 +1557,7 @@
       "alive": true,
       "score": 216,
       "distance": 55,
-      "responseTimeUs": 255,
+      "responseTimeUs": 859,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1585,7 +1585,7 @@
       "alive": true,
       "score": 217,
       "distance": 56,
-      "responseTimeUs": 323,
+      "responseTimeUs": 897,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1613,7 +1613,7 @@
       "alive": true,
       "score": 238,
       "distance": 57,
-      "responseTimeUs": 282,
+      "responseTimeUs": 993,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1641,7 +1641,7 @@
       "alive": true,
       "score": 239,
       "distance": 58,
-      "responseTimeUs": 255,
+      "responseTimeUs": 935,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1669,7 +1669,7 @@
       "alive": true,
       "score": 240,
       "distance": 59,
-      "responseTimeUs": 350,
+      "responseTimeUs": 823,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1697,7 +1697,7 @@
       "alive": true,
       "score": 241,
       "distance": 60,
-      "responseTimeUs": 253,
+      "responseTimeUs": 881,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1725,7 +1725,7 @@
       "alive": true,
       "score": 242,
       "distance": 61,
-      "responseTimeUs": 251,
+      "responseTimeUs": 788,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1753,7 +1753,7 @@
       "alive": true,
       "score": 243,
       "distance": 62,
-      "responseTimeUs": 214,
+      "responseTimeUs": 803,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1781,7 +1781,7 @@
       "alive": true,
       "score": 244,
       "distance": 63,
-      "responseTimeUs": 326,
+      "responseTimeUs": 1151,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1809,7 +1809,7 @@
       "alive": true,
       "score": 245,
       "distance": 64,
-      "responseTimeUs": 228,
+      "responseTimeUs": 752,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1837,7 +1837,7 @@
       "alive": true,
       "score": 246,
       "distance": 65,
-      "responseTimeUs": 293,
+      "responseTimeUs": 903,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1865,7 +1865,7 @@
       "alive": true,
       "score": 267,
       "distance": 66,
-      "responseTimeUs": 457,
+      "responseTimeUs": 759,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1893,7 +1893,7 @@
       "alive": true,
       "score": 268,
       "distance": 67,
-      "responseTimeUs": 257,
+      "responseTimeUs": 751,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1921,7 +1921,7 @@
       "alive": true,
       "score": 269,
       "distance": 68,
-      "responseTimeUs": 241,
+      "responseTimeUs": 728,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1949,7 +1949,7 @@
       "alive": true,
       "score": 270,
       "distance": 69,
-      "responseTimeUs": 253,
+      "responseTimeUs": 697,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -1977,7 +1977,7 @@
       "alive": true,
       "score": 291,
       "distance": 70,
-      "responseTimeUs": 207,
+      "responseTimeUs": 689,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2005,7 +2005,7 @@
       "alive": true,
       "score": 302,
       "distance": 71,
-      "responseTimeUs": 234,
+      "responseTimeUs": 673,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2033,7 +2033,7 @@
       "alive": true,
       "score": 303,
       "distance": 72,
-      "responseTimeUs": 219,
+      "responseTimeUs": 658,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2061,7 +2061,7 @@
       "alive": true,
       "score": 304,
       "distance": 73,
-      "responseTimeUs": 262,
+      "responseTimeUs": 699,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2089,7 +2089,7 @@
       "alive": true,
       "score": 305,
       "distance": 74,
-      "responseTimeUs": 237,
+      "responseTimeUs": 662,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2117,7 +2117,7 @@
       "alive": true,
       "score": 326,
       "distance": 75,
-      "responseTimeUs": 255,
+      "responseTimeUs": 776,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2145,7 +2145,7 @@
       "alive": true,
       "score": 327,
       "distance": 76,
-      "responseTimeUs": 211,
+      "responseTimeUs": 790,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2173,7 +2173,7 @@
       "alive": true,
       "score": 328,
       "distance": 77,
-      "responseTimeUs": 213,
+      "responseTimeUs": 726,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2201,7 +2201,7 @@
       "alive": true,
       "score": 329,
       "distance": 78,
-      "responseTimeUs": 204,
+      "responseTimeUs": 574,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2229,7 +2229,7 @@
       "alive": true,
       "score": 330,
       "distance": 79,
-      "responseTimeUs": 211,
+      "responseTimeUs": 722,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2257,7 +2257,7 @@
       "alive": true,
       "score": 331,
       "distance": 80,
-      "responseTimeUs": 275,
+      "responseTimeUs": 546,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2285,7 +2285,7 @@
       "alive": true,
       "score": 342,
       "distance": 81,
-      "responseTimeUs": 252,
+      "responseTimeUs": 540,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2313,7 +2313,7 @@
       "alive": true,
       "score": 363,
       "distance": 82,
-      "responseTimeUs": 263,
+      "responseTimeUs": 518,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2341,7 +2341,7 @@
       "alive": true,
       "score": 394,
       "distance": 83,
-      "responseTimeUs": 208,
+      "responseTimeUs": 536,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2369,7 +2369,7 @@
       "alive": true,
       "score": 395,
       "distance": 84,
-      "responseTimeUs": 223,
+      "responseTimeUs": 1076,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2397,7 +2397,7 @@
       "alive": true,
       "score": 406,
       "distance": 85,
-      "responseTimeUs": 212,
+      "responseTimeUs": 667,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2425,7 +2425,7 @@
       "alive": true,
       "score": 407,
       "distance": 86,
-      "responseTimeUs": 195,
+      "responseTimeUs": 714,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2453,7 +2453,7 @@
       "alive": true,
       "score": 408,
       "distance": 87,
-      "responseTimeUs": 405,
+      "responseTimeUs": 561,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2481,7 +2481,7 @@
       "alive": true,
       "score": 409,
       "distance": 88,
-      "responseTimeUs": 244,
+      "responseTimeUs": 512,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2509,7 +2509,7 @@
       "alive": true,
       "score": 410,
       "distance": 89,
-      "responseTimeUs": 204,
+      "responseTimeUs": 482,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2537,7 +2537,7 @@
       "alive": true,
       "score": 411,
       "distance": 90,
-      "responseTimeUs": 214,
+      "responseTimeUs": 486,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2565,7 +2565,7 @@
       "alive": true,
       "score": 412,
       "distance": 91,
-      "responseTimeUs": 227,
+      "responseTimeUs": 465,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2593,7 +2593,7 @@
       "alive": true,
       "score": 413,
       "distance": 92,
-      "responseTimeUs": 196,
+      "responseTimeUs": 500,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2621,7 +2621,7 @@
       "alive": true,
       "score": 414,
       "distance": 93,
-      "responseTimeUs": 206,
+      "responseTimeUs": 464,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2649,7 +2649,7 @@
       "alive": true,
       "score": 415,
       "distance": 94,
-      "responseTimeUs": 195,
+      "responseTimeUs": 440,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2677,7 +2677,7 @@
       "alive": true,
       "score": 416,
       "distance": 95,
-      "responseTimeUs": 181,
+      "responseTimeUs": 440,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2705,7 +2705,7 @@
       "alive": true,
       "score": 417,
       "distance": 96,
-      "responseTimeUs": 197,
+      "responseTimeUs": 483,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2733,7 +2733,7 @@
       "alive": true,
       "score": 418,
       "distance": 97,
-      "responseTimeUs": 208,
+      "responseTimeUs": 438,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2761,7 +2761,7 @@
       "alive": true,
       "score": 419,
       "distance": 98,
-      "responseTimeUs": 201,
+      "responseTimeUs": 427,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2789,7 +2789,7 @@
       "alive": true,
       "score": 420,
       "distance": 99,
-      "responseTimeUs": 212,
+      "responseTimeUs": 395,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2817,7 +2817,7 @@
       "alive": true,
       "score": 421,
       "distance": 100,
-      "responseTimeUs": 213,
+      "responseTimeUs": 392,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2845,7 +2845,7 @@
       "alive": true,
       "score": 422,
       "distance": 101,
-      "responseTimeUs": 216,
+      "responseTimeUs": 385,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2873,7 +2873,7 @@
       "alive": true,
       "score": 423,
       "distance": 102,
-      "responseTimeUs": 200,
+      "responseTimeUs": 444,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2901,7 +2901,7 @@
       "alive": true,
       "score": 434,
       "distance": 103,
-      "responseTimeUs": 173,
+      "responseTimeUs": 739,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2929,7 +2929,7 @@
       "alive": true,
       "score": 435,
       "distance": 104,
-      "responseTimeUs": 191,
+      "responseTimeUs": 402,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2957,7 +2957,7 @@
       "alive": true,
       "score": 436,
       "distance": 105,
-      "responseTimeUs": 168,
+      "responseTimeUs": 367,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -2985,7 +2985,7 @@
       "alive": true,
       "score": 457,
       "distance": 106,
-      "responseTimeUs": 282,
+      "responseTimeUs": 415,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3013,7 +3013,7 @@
       "alive": true,
       "score": 458,
       "distance": 107,
-      "responseTimeUs": 196,
+      "responseTimeUs": 367,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3041,7 +3041,7 @@
       "alive": true,
       "score": 459,
       "distance": 108,
-      "responseTimeUs": 197,
+      "responseTimeUs": 340,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3069,7 +3069,7 @@
       "alive": true,
       "score": 460,
       "distance": 109,
-      "responseTimeUs": 205,
+      "responseTimeUs": 365,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3097,7 +3097,7 @@
       "alive": true,
       "score": 461,
       "distance": 110,
-      "responseTimeUs": 200,
+      "responseTimeUs": 371,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3125,7 +3125,7 @@
       "alive": true,
       "score": 462,
       "distance": 111,
-      "responseTimeUs": 223,
+      "responseTimeUs": 419,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3153,7 +3153,7 @@
       "alive": true,
       "score": 493,
       "distance": 112,
-      "responseTimeUs": 205,
+      "responseTimeUs": 343,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3181,7 +3181,7 @@
       "alive": true,
       "score": 494,
       "distance": 113,
-      "responseTimeUs": 188,
+      "responseTimeUs": 403,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3209,7 +3209,7 @@
       "alive": true,
       "score": 495,
       "distance": 114,
-      "responseTimeUs": 185,
+      "responseTimeUs": 353,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3237,7 +3237,7 @@
       "alive": true,
       "score": 496,
       "distance": 115,
-      "responseTimeUs": 200,
+      "responseTimeUs": 335,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3265,7 +3265,7 @@
       "alive": true,
       "score": 527,
       "distance": 116,
-      "responseTimeUs": 206,
+      "responseTimeUs": 358,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3293,7 +3293,7 @@
       "alive": true,
       "score": 528,
       "distance": 117,
-      "responseTimeUs": 194,
+      "responseTimeUs": 307,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3321,7 +3321,7 @@
       "alive": true,
       "score": 559,
       "distance": 118,
-      "responseTimeUs": 188,
+      "responseTimeUs": 308,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3349,7 +3349,7 @@
       "alive": true,
       "score": 560,
       "distance": 119,
-      "responseTimeUs": 169,
+      "responseTimeUs": 314,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3377,7 +3377,7 @@
       "alive": true,
       "score": 561,
       "distance": 120,
-      "responseTimeUs": 219,
+      "responseTimeUs": 338,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3405,7 +3405,7 @@
       "alive": true,
       "score": 592,
       "distance": 121,
-      "responseTimeUs": 231,
+      "responseTimeUs": 282,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3433,7 +3433,7 @@
       "alive": true,
       "score": 593,
       "distance": 122,
-      "responseTimeUs": 197,
+      "responseTimeUs": 304,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3461,7 +3461,7 @@
       "alive": true,
       "score": 604,
       "distance": 123,
-      "responseTimeUs": 156,
+      "responseTimeUs": 307,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3489,7 +3489,7 @@
       "alive": true,
       "score": 635,
       "distance": 124,
-      "responseTimeUs": 186,
+      "responseTimeUs": 318,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3517,7 +3517,7 @@
       "alive": true,
       "score": 636,
       "distance": 125,
-      "responseTimeUs": 159,
+      "responseTimeUs": 342,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3545,7 +3545,7 @@
       "alive": true,
       "score": 637,
       "distance": 126,
-      "responseTimeUs": 156,
+      "responseTimeUs": 333,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3573,7 +3573,7 @@
       "alive": true,
       "score": 638,
       "distance": 127,
-      "responseTimeUs": 227,
+      "responseTimeUs": 419,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3601,7 +3601,7 @@
       "alive": true,
       "score": 639,
       "distance": 128,
-      "responseTimeUs": 193,
+      "responseTimeUs": 376,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3629,7 +3629,7 @@
       "alive": true,
       "score": 660,
       "distance": 129,
-      "responseTimeUs": 187,
+      "responseTimeUs": 338,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3657,7 +3657,7 @@
       "alive": true,
       "score": 661,
       "distance": 130,
-      "responseTimeUs": 195,
+      "responseTimeUs": 339,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3685,7 +3685,7 @@
       "alive": true,
       "score": 662,
       "distance": 131,
-      "responseTimeUs": 177,
+      "responseTimeUs": 352,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3713,7 +3713,7 @@
       "alive": true,
       "score": 663,
       "distance": 132,
-      "responseTimeUs": 163,
+      "responseTimeUs": 322,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3741,7 +3741,7 @@
       "alive": true,
       "score": 664,
       "distance": 133,
-      "responseTimeUs": 149,
+      "responseTimeUs": 311,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3769,7 +3769,7 @@
       "alive": true,
       "score": 665,
       "distance": 134,
-      "responseTimeUs": 231,
+      "responseTimeUs": 300,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3797,7 +3797,7 @@
       "alive": true,
       "score": 666,
       "distance": 135,
-      "responseTimeUs": 144,
+      "responseTimeUs": 289,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3825,7 +3825,7 @@
       "alive": true,
       "score": 667,
       "distance": 136,
-      "responseTimeUs": 174,
+      "responseTimeUs": 274,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3853,7 +3853,7 @@
       "alive": true,
       "score": 668,
       "distance": 137,
-      "responseTimeUs": 196,
+      "responseTimeUs": 295,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3881,7 +3881,7 @@
       "alive": true,
       "score": 669,
       "distance": 138,
-      "responseTimeUs": 190,
+      "responseTimeUs": 348,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3909,7 +3909,7 @@
       "alive": true,
       "score": 690,
       "distance": 139,
-      "responseTimeUs": 157,
+      "responseTimeUs": 265,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3937,7 +3937,7 @@
       "alive": true,
       "score": 691,
       "distance": 140,
-      "responseTimeUs": 161,
+      "responseTimeUs": 325,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3965,7 +3965,7 @@
       "alive": true,
       "score": 692,
       "distance": 141,
-      "responseTimeUs": 186,
+      "responseTimeUs": 257,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -3993,7 +3993,7 @@
       "alive": true,
       "score": 693,
       "distance": 142,
-      "responseTimeUs": 156,
+      "responseTimeUs": 248,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4021,7 +4021,7 @@
       "alive": true,
       "score": 694,
       "distance": 143,
-      "responseTimeUs": 175,
+      "responseTimeUs": 272,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4049,7 +4049,7 @@
       "alive": true,
       "score": 695,
       "distance": 144,
-      "responseTimeUs": 160,
+      "responseTimeUs": 253,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4077,7 +4077,7 @@
       "alive": true,
       "score": 696,
       "distance": 145,
-      "responseTimeUs": 178,
+      "responseTimeUs": 256,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4105,7 +4105,7 @@
       "alive": true,
       "score": 697,
       "distance": 146,
-      "responseTimeUs": 217,
+      "responseTimeUs": 258,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4133,7 +4133,7 @@
       "alive": true,
       "score": 698,
       "distance": 147,
-      "responseTimeUs": 206,
+      "responseTimeUs": 305,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4161,7 +4161,7 @@
       "alive": true,
       "score": 699,
       "distance": 148,
-      "responseTimeUs": 161,
+      "responseTimeUs": 318,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4189,7 +4189,7 @@
       "alive": true,
       "score": 720,
       "distance": 149,
-      "responseTimeUs": 188,
+      "responseTimeUs": 253,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4217,7 +4217,7 @@
       "alive": true,
       "score": 721,
       "distance": 150,
-      "responseTimeUs": 196,
+      "responseTimeUs": 103,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4245,7 +4245,7 @@
       "alive": true,
       "score": 722,
       "distance": 151,
-      "responseTimeUs": 165,
+      "responseTimeUs": 144,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4273,7 +4273,7 @@
       "alive": true,
       "score": 753,
       "distance": 152,
-      "responseTimeUs": 137,
+      "responseTimeUs": 115,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4301,7 +4301,7 @@
       "alive": true,
       "score": 754,
       "distance": 153,
-      "responseTimeUs": 163,
+      "responseTimeUs": 128,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4329,7 +4329,7 @@
       "alive": true,
       "score": 755,
       "distance": 154,
-      "responseTimeUs": 149,
+      "responseTimeUs": 97,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4357,7 +4357,7 @@
       "alive": true,
       "score": 756,
       "distance": 155,
-      "responseTimeUs": 148,
+      "responseTimeUs": 108,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4385,7 +4385,7 @@
       "alive": true,
       "score": 757,
       "distance": 156,
-      "responseTimeUs": 140,
+      "responseTimeUs": 108,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4413,7 +4413,7 @@
       "alive": true,
       "score": 758,
       "distance": 157,
-      "responseTimeUs": 126,
+      "responseTimeUs": 109,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4441,7 +4441,7 @@
       "alive": true,
       "score": 769,
       "distance": 158,
-      "responseTimeUs": 123,
+      "responseTimeUs": 101,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4469,7 +4469,7 @@
       "alive": true,
       "score": 770,
       "distance": 159,
-      "responseTimeUs": 158,
+      "responseTimeUs": 117,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4497,7 +4497,7 @@
       "alive": true,
       "score": 771,
       "distance": 160,
-      "responseTimeUs": 149,
+      "responseTimeUs": 119,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4525,7 +4525,7 @@
       "alive": true,
       "score": 772,
       "distance": 161,
-      "responseTimeUs": 136,
+      "responseTimeUs": 165,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4553,7 +4553,7 @@
       "alive": true,
       "score": 773,
       "distance": 162,
-      "responseTimeUs": 129,
+      "responseTimeUs": 125,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4581,7 +4581,7 @@
       "alive": true,
       "score": 774,
       "distance": 163,
-      "responseTimeUs": 162,
+      "responseTimeUs": 214,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4609,7 +4609,7 @@
       "alive": true,
       "score": 775,
       "distance": 164,
-      "responseTimeUs": 177,
+      "responseTimeUs": 145,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4637,7 +4637,7 @@
       "alive": true,
       "score": 776,
       "distance": 165,
-      "responseTimeUs": 186,
+      "responseTimeUs": 137,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4665,7 +4665,7 @@
       "alive": true,
       "score": 777,
       "distance": 166,
-      "responseTimeUs": 163,
+      "responseTimeUs": 176,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4693,7 +4693,7 @@
       "alive": true,
       "score": 778,
       "distance": 167,
-      "responseTimeUs": 147,
+      "responseTimeUs": 140,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4721,7 +4721,7 @@
       "alive": true,
       "score": 779,
       "distance": 168,
-      "responseTimeUs": 156,
+      "responseTimeUs": 129,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4749,7 +4749,7 @@
       "alive": true,
       "score": 800,
       "distance": 169,
-      "responseTimeUs": 168,
+      "responseTimeUs": 129,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4777,7 +4777,7 @@
       "alive": true,
       "score": 811,
       "distance": 170,
-      "responseTimeUs": 184,
+      "responseTimeUs": 161,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4805,7 +4805,7 @@
       "alive": true,
       "score": 812,
       "distance": 171,
-      "responseTimeUs": 139,
+      "responseTimeUs": 131,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4833,7 +4833,7 @@
       "alive": true,
       "score": 813,
       "distance": 172,
-      "responseTimeUs": 132,
+      "responseTimeUs": 198,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4861,7 +4861,7 @@
       "alive": true,
       "score": 814,
       "distance": 173,
-      "responseTimeUs": 168,
+      "responseTimeUs": 199,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4889,7 +4889,7 @@
       "alive": true,
       "score": 815,
       "distance": 174,
-      "responseTimeUs": 190,
+      "responseTimeUs": 165,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4917,7 +4917,7 @@
       "alive": true,
       "score": 816,
       "distance": 175,
-      "responseTimeUs": 139,
+      "responseTimeUs": 128,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4945,7 +4945,7 @@
       "alive": true,
       "score": 817,
       "distance": 176,
-      "responseTimeUs": 172,
+      "responseTimeUs": 105,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -4973,7 +4973,7 @@
       "alive": true,
       "score": 818,
       "distance": 177,
-      "responseTimeUs": 145,
+      "responseTimeUs": 100,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5001,7 +5001,7 @@
       "alive": true,
       "score": 819,
       "distance": 178,
-      "responseTimeUs": 1198,
+      "responseTimeUs": 770,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5029,7 +5029,7 @@
       "alive": true,
       "score": 820,
       "distance": 179,
-      "responseTimeUs": 222,
+      "responseTimeUs": 184,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5057,7 +5057,7 @@
       "alive": true,
       "score": 841,
       "distance": 180,
-      "responseTimeUs": 171,
+      "responseTimeUs": 128,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5085,7 +5085,7 @@
       "alive": true,
       "score": 842,
       "distance": 181,
-      "responseTimeUs": 141,
+      "responseTimeUs": 109,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5113,7 +5113,7 @@
       "alive": true,
       "score": 843,
       "distance": 182,
-      "responseTimeUs": 123,
+      "responseTimeUs": 129,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5141,7 +5141,7 @@
       "alive": true,
       "score": 844,
       "distance": 183,
-      "responseTimeUs": 130,
+      "responseTimeUs": 118,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5169,7 +5169,7 @@
       "alive": true,
       "score": 875,
       "distance": 184,
-      "responseTimeUs": 132,
+      "responseTimeUs": 145,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5197,7 +5197,7 @@
       "alive": true,
       "score": 876,
       "distance": 185,
-      "responseTimeUs": 138,
+      "responseTimeUs": 134,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5225,7 +5225,7 @@
       "alive": true,
       "score": 877,
       "distance": 186,
-      "responseTimeUs": 160,
+      "responseTimeUs": 301,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5253,7 +5253,7 @@
       "alive": true,
       "score": 878,
       "distance": 187,
-      "responseTimeUs": 149,
+      "responseTimeUs": 148,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5281,7 +5281,7 @@
       "alive": true,
       "score": 879,
       "distance": 188,
-      "responseTimeUs": 144,
+      "responseTimeUs": 110,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5309,7 +5309,7 @@
       "alive": true,
       "score": 880,
       "distance": 189,
-      "responseTimeUs": 143,
+      "responseTimeUs": 145,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5337,7 +5337,7 @@
       "alive": true,
       "score": 891,
       "distance": 190,
-      "responseTimeUs": 147,
+      "responseTimeUs": 133,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5365,7 +5365,7 @@
       "alive": true,
       "score": 892,
       "distance": 191,
-      "responseTimeUs": 159,
+      "responseTimeUs": 117,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5393,7 +5393,7 @@
       "alive": true,
       "score": 893,
       "distance": 192,
-      "responseTimeUs": 125,
+      "responseTimeUs": 109,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5421,7 +5421,7 @@
       "alive": true,
       "score": 894,
       "distance": 193,
-      "responseTimeUs": 121,
+      "responseTimeUs": 110,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5449,7 +5449,7 @@
       "alive": true,
       "score": 895,
       "distance": 194,
-      "responseTimeUs": 152,
+      "responseTimeUs": 131,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5477,7 +5477,7 @@
       "alive": true,
       "score": 896,
       "distance": 195,
-      "responseTimeUs": 155,
+      "responseTimeUs": 142,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5505,7 +5505,7 @@
       "alive": true,
       "score": 897,
       "distance": 196,
-      "responseTimeUs": 155,
+      "responseTimeUs": 121,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5533,7 +5533,7 @@
       "alive": true,
       "score": 898,
       "distance": 197,
-      "responseTimeUs": 167,
+      "responseTimeUs": 115,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5561,7 +5561,7 @@
       "alive": true,
       "score": 909,
       "distance": 198,
-      "responseTimeUs": 122,
+      "responseTimeUs": 106,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5589,7 +5589,7 @@
       "alive": true,
       "score": 910,
       "distance": 199,
-      "responseTimeUs": 149,
+      "responseTimeUs": 141,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5617,7 +5617,7 @@
       "alive": true,
       "score": 921,
       "distance": 200,
-      "responseTimeUs": 134,
+      "responseTimeUs": 106,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5645,7 +5645,7 @@
       "alive": true,
       "score": 922,
       "distance": 201,
-      "responseTimeUs": 126,
+      "responseTimeUs": 113,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5673,7 +5673,7 @@
       "alive": true,
       "score": 923,
       "distance": 202,
-      "responseTimeUs": 157,
+      "responseTimeUs": 97,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5701,7 +5701,7 @@
       "alive": true,
       "score": 924,
       "distance": 203,
-      "responseTimeUs": 120,
+      "responseTimeUs": 83,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5729,7 +5729,7 @@
       "alive": true,
       "score": 925,
       "distance": 204,
-      "responseTimeUs": 142,
+      "responseTimeUs": 98,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5757,7 +5757,7 @@
       "alive": true,
       "score": 926,
       "distance": 205,
-      "responseTimeUs": 130,
+      "responseTimeUs": 101,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5785,7 +5785,7 @@
       "alive": true,
       "score": 937,
       "distance": 206,
-      "responseTimeUs": 131,
+      "responseTimeUs": 93,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5813,7 +5813,7 @@
       "alive": true,
       "score": 938,
       "distance": 207,
-      "responseTimeUs": 126,
+      "responseTimeUs": 121,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5841,7 +5841,7 @@
       "alive": true,
       "score": 939,
       "distance": 208,
-      "responseTimeUs": 128,
+      "responseTimeUs": 156,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5869,7 +5869,7 @@
       "alive": true,
       "score": 940,
       "distance": 209,
-      "responseTimeUs": 118,
+      "responseTimeUs": 241,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5897,7 +5897,7 @@
       "alive": true,
       "score": 951,
       "distance": 210,
-      "responseTimeUs": 142,
+      "responseTimeUs": 139,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5925,7 +5925,7 @@
       "alive": true,
       "score": 952,
       "distance": 211,
-      "responseTimeUs": 166,
+      "responseTimeUs": 145,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5953,7 +5953,7 @@
       "alive": true,
       "score": 953,
       "distance": 212,
-      "responseTimeUs": 131,
+      "responseTimeUs": 105,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -5981,7 +5981,7 @@
       "alive": true,
       "score": 984,
       "distance": 213,
-      "responseTimeUs": 146,
+      "responseTimeUs": 114,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6009,7 +6009,7 @@
       "alive": true,
       "score": 985,
       "distance": 214,
-      "responseTimeUs": 170,
+      "responseTimeUs": 126,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6037,7 +6037,7 @@
       "alive": true,
       "score": 1016,
       "distance": 215,
-      "responseTimeUs": 149,
+      "responseTimeUs": 126,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6065,7 +6065,7 @@
       "alive": true,
       "score": 1017,
       "distance": 216,
-      "responseTimeUs": 155,
+      "responseTimeUs": 121,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6093,7 +6093,7 @@
       "alive": true,
       "score": 1018,
       "distance": 217,
-      "responseTimeUs": 126,
+      "responseTimeUs": 109,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6121,7 +6121,7 @@
       "alive": true,
       "score": 1019,
       "distance": 218,
-      "responseTimeUs": 115,
+      "responseTimeUs": 125,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6149,7 +6149,7 @@
       "alive": true,
       "score": 1020,
       "distance": 219,
-      "responseTimeUs": 112,
+      "responseTimeUs": 121,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6177,7 +6177,7 @@
       "alive": true,
       "score": 1021,
       "distance": 220,
-      "responseTimeUs": 118,
+      "responseTimeUs": 99,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6205,7 +6205,7 @@
       "alive": true,
       "score": 1022,
       "distance": 221,
-      "responseTimeUs": 116,
+      "responseTimeUs": 97,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6233,7 +6233,7 @@
       "alive": true,
       "score": 1023,
       "distance": 222,
-      "responseTimeUs": 179,
+      "responseTimeUs": 86,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6261,7 +6261,7 @@
       "alive": true,
       "score": 1024,
       "distance": 223,
-      "responseTimeUs": 245,
+      "responseTimeUs": 129,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6289,7 +6289,7 @@
       "alive": true,
       "score": 1025,
       "distance": 224,
-      "responseTimeUs": 148,
+      "responseTimeUs": 98,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6317,7 +6317,7 @@
       "alive": true,
       "score": 1026,
       "distance": 225,
-      "responseTimeUs": 150,
+      "responseTimeUs": 135,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6345,7 +6345,7 @@
       "alive": true,
       "score": 1027,
       "distance": 226,
-      "responseTimeUs": 122,
+      "responseTimeUs": 114,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6373,7 +6373,7 @@
       "alive": true,
       "score": 1028,
       "distance": 227,
-      "responseTimeUs": 123,
+      "responseTimeUs": 120,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6401,7 +6401,7 @@
       "alive": true,
       "score": 1029,
       "distance": 228,
-      "responseTimeUs": 115,
+      "responseTimeUs": 94,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6429,7 +6429,7 @@
       "alive": true,
       "score": 1030,
       "distance": 229,
-      "responseTimeUs": 127,
+      "responseTimeUs": 97,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6457,7 +6457,7 @@
       "alive": true,
       "score": 1031,
       "distance": 230,
-      "responseTimeUs": 136,
+      "responseTimeUs": 107,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6485,7 +6485,7 @@
       "alive": true,
       "score": 1052,
       "distance": 231,
-      "responseTimeUs": 174,
+      "responseTimeUs": 134,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6513,7 +6513,7 @@
       "alive": true,
       "score": 1053,
       "distance": 232,
-      "responseTimeUs": 125,
+      "responseTimeUs": 104,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6541,7 +6541,7 @@
       "alive": true,
       "score": 1054,
       "distance": 233,
-      "responseTimeUs": 186,
+      "responseTimeUs": 170,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6569,7 +6569,7 @@
       "alive": true,
       "score": 1065,
       "distance": 234,
-      "responseTimeUs": 108,
+      "responseTimeUs": 104,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6593,11 +6593,11 @@
       "tick": 235,
       "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveRight",
       "alive": true,
       "score": 1066,
       "distance": 235,
-      "responseTimeUs": 101,
+      "responseTimeUs": 79,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6619,13 +6619,13 @@
     },
     {
       "tick": 236,
-      "lane": "Center",
+      "lane": "Right",
       "stance": "Running",
-      "action": "MoveLeft",
+      "action": "KeepRunning",
       "alive": true,
       "score": 1067,
       "distance": 236,
-      "responseTimeUs": 109,
+      "responseTimeUs": 88,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6647,13 +6647,13 @@
     },
     {
       "tick": 237,
-      "lane": "Left",
+      "lane": "Right",
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
       "score": 1068,
       "distance": 237,
-      "responseTimeUs": 108,
+      "responseTimeUs": 99,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6675,13 +6675,13 @@
     },
     {
       "tick": 238,
-      "lane": "Left",
+      "lane": "Right",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveLeft",
       "alive": true,
       "score": 1069,
       "distance": 238,
-      "responseTimeUs": 107,
+      "responseTimeUs": 82,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6703,13 +6703,13 @@
     },
     {
       "tick": 239,
-      "lane": "Left",
+      "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveLeft",
       "alive": true,
       "score": 1070,
       "distance": 239,
-      "responseTimeUs": 108,
+      "responseTimeUs": 105,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6737,7 +6737,7 @@
       "alive": true,
       "score": 1071,
       "distance": 240,
-      "responseTimeUs": 114,
+      "responseTimeUs": 109,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6765,7 +6765,7 @@
       "alive": true,
       "score": 1082,
       "distance": 241,
-      "responseTimeUs": 117,
+      "responseTimeUs": 94,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6793,7 +6793,7 @@
       "alive": true,
       "score": 1083,
       "distance": 242,
-      "responseTimeUs": 126,
+      "responseTimeUs": 104,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6821,7 +6821,7 @@
       "alive": true,
       "score": 1084,
       "distance": 243,
-      "responseTimeUs": 114,
+      "responseTimeUs": 88,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6849,7 +6849,7 @@
       "alive": true,
       "score": 1085,
       "distance": 244,
-      "responseTimeUs": 134,
+      "responseTimeUs": 103,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6877,7 +6877,7 @@
       "alive": true,
       "score": 1116,
       "distance": 245,
-      "responseTimeUs": 177,
+      "responseTimeUs": 93,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6905,7 +6905,7 @@
       "alive": true,
       "score": 1137,
       "distance": 246,
-      "responseTimeUs": 116,
+      "responseTimeUs": 125,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6933,7 +6933,7 @@
       "alive": true,
       "score": 1138,
       "distance": 247,
-      "responseTimeUs": 102,
+      "responseTimeUs": 110,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6961,7 +6961,7 @@
       "alive": true,
       "score": 1139,
       "distance": 248,
-      "responseTimeUs": 111,
+      "responseTimeUs": 182,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -6989,7 +6989,7 @@
       "alive": true,
       "score": 1140,
       "distance": 249,
-      "responseTimeUs": 119,
+      "responseTimeUs": 107,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7017,7 +7017,7 @@
       "alive": true,
       "score": 1141,
       "distance": 250,
-      "responseTimeUs": 110,
+      "responseTimeUs": 132,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7041,11 +7041,11 @@
       "tick": 251,
       "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveRight",
       "alive": true,
       "score": 1142,
       "distance": 251,
-      "responseTimeUs": 113,
+      "responseTimeUs": 99,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7067,13 +7067,13 @@
     },
     {
       "tick": 252,
-      "lane": "Center",
+      "lane": "Right",
       "stance": "Running",
-      "action": "MoveLeft",
+      "action": "KeepRunning",
       "alive": true,
       "score": 1143,
       "distance": 252,
-      "responseTimeUs": 120,
+      "responseTimeUs": 110,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7095,13 +7095,13 @@
     },
     {
       "tick": 253,
-      "lane": "Left",
+      "lane": "Right",
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
       "score": 1144,
       "distance": 253,
-      "responseTimeUs": 133,
+      "responseTimeUs": 91,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7123,13 +7123,13 @@
     },
     {
       "tick": 254,
-      "lane": "Left",
+      "lane": "Right",
       "stance": "Running",
-      "action": "Jump",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1155,
+      "score": 1145,
       "distance": 254,
-      "responseTimeUs": 139,
+      "responseTimeUs": 143,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7151,13 +7151,13 @@
     },
     {
       "tick": 255,
-      "lane": "Left",
-      "stance": "Jumping",
+      "lane": "Right",
+      "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1156,
+      "score": 1146,
       "distance": 255,
-      "responseTimeUs": 263,
+      "responseTimeUs": 216,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7179,13 +7179,13 @@
     },
     {
       "tick": 256,
-      "lane": "Left",
+      "lane": "Right",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "Jump",
       "alive": true,
-      "score": 1157,
+      "score": 1147,
       "distance": 256,
-      "responseTimeUs": 133,
+      "responseTimeUs": 118,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7207,13 +7207,13 @@
     },
     {
       "tick": 257,
-      "lane": "Left",
-      "stance": "Running",
+      "lane": "Right",
+      "stance": "Jumping",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1158,
+      "score": 1148,
       "distance": 257,
-      "responseTimeUs": 122,
+      "responseTimeUs": 111,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7235,13 +7235,13 @@
     },
     {
       "tick": 258,
-      "lane": "Left",
+      "lane": "Right",
       "stance": "Running",
-      "action": "Jump",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1159,
+      "score": 1149,
       "distance": 258,
-      "responseTimeUs": 109,
+      "responseTimeUs": 102,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7263,13 +7263,13 @@
     },
     {
       "tick": 259,
-      "lane": "Left",
-      "stance": "Jumping",
-      "action": "KeepRunning",
+      "lane": "Right",
+      "stance": "Running",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1190,
+      "score": 1150,
       "distance": 259,
-      "responseTimeUs": 112,
+      "responseTimeUs": 87,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7291,13 +7291,13 @@
     },
     {
       "tick": 260,
-      "lane": "Left",
+      "lane": "Center",
       "stance": "Running",
-      "action": "MoveRight",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1191,
+      "score": 1151,
       "distance": 260,
-      "responseTimeUs": 125,
+      "responseTimeUs": 95,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7321,11 +7321,11 @@
       "tick": 261,
       "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveRight",
       "alive": true,
-      "score": 1192,
+      "score": 1152,
       "distance": 261,
-      "responseTimeUs": 114,
+      "responseTimeUs": 80,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7347,13 +7347,13 @@
     },
     {
       "tick": 262,
-      "lane": "Center",
+      "lane": "Right",
       "stance": "Running",
-      "action": "MoveRight",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1203,
+      "score": 1153,
       "distance": 262,
-      "responseTimeUs": 126,
+      "responseTimeUs": 75,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7379,9 +7379,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1204,
+      "score": 1154,
       "distance": 263,
-      "responseTimeUs": 126,
+      "responseTimeUs": 82,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7407,9 +7407,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1205,
+      "score": 1155,
       "distance": 264,
-      "responseTimeUs": 123,
+      "responseTimeUs": 109,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7435,9 +7435,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1206,
+      "score": 1156,
       "distance": 265,
-      "responseTimeUs": 240,
+      "responseTimeUs": 110,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7463,9 +7463,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1207,
+      "score": 1157,
       "distance": 266,
-      "responseTimeUs": 142,
+      "responseTimeUs": 89,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7491,9 +7491,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1208,
+      "score": 1158,
       "distance": 267,
-      "responseTimeUs": 152,
+      "responseTimeUs": 90,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7517,11 +7517,11 @@
       "tick": 268,
       "lane": "Right",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1209,
+      "score": 1159,
       "distance": 268,
-      "responseTimeUs": 162,
+      "responseTimeUs": 121,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7543,13 +7543,13 @@
     },
     {
       "tick": 269,
-      "lane": "Right",
+      "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1210,
+      "score": 1160,
       "distance": 269,
-      "responseTimeUs": 141,
+      "responseTimeUs": 127,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7571,13 +7571,13 @@
     },
     {
       "tick": 270,
-      "lane": "Right",
+      "lane": "Left",
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1211,
+      "score": 1161,
       "distance": 270,
-      "responseTimeUs": 103,
+      "responseTimeUs": 115,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7599,13 +7599,13 @@
     },
     {
       "tick": 271,
-      "lane": "Right",
+      "lane": "Left",
       "stance": "Running",
-      "action": "MoveLeft",
+      "action": "MoveRight",
       "alive": true,
-      "score": 1212,
+      "score": 1162,
       "distance": 271,
-      "responseTimeUs": 102,
+      "responseTimeUs": 179,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7631,9 +7631,9 @@
       "stance": "Running",
       "action": "Jump",
       "alive": true,
-      "score": 1213,
+      "score": 1163,
       "distance": 272,
-      "responseTimeUs": 111,
+      "responseTimeUs": 122,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7659,9 +7659,9 @@
       "stance": "Jumping",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1244,
+      "score": 1194,
       "distance": 273,
-      "responseTimeUs": 138,
+      "responseTimeUs": 116,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7687,9 +7687,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1265,
+      "score": 1215,
       "distance": 274,
-      "responseTimeUs": 133,
+      "responseTimeUs": 114,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7713,11 +7713,11 @@
       "tick": 275,
       "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveRight",
       "alive": true,
-      "score": 1296,
+      "score": 1246,
       "distance": 275,
-      "responseTimeUs": 185,
+      "responseTimeUs": 78,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7739,13 +7739,13 @@
     },
     {
       "tick": 276,
-      "lane": "Center",
+      "lane": "Right",
       "stance": "Running",
-      "action": "MoveRight",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1307,
+      "score": 1247,
       "distance": 276,
-      "responseTimeUs": 151,
+      "responseTimeUs": 78,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7771,9 +7771,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1338,
+      "score": 1278,
       "distance": 277,
-      "responseTimeUs": 184,
+      "responseTimeUs": 87,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7797,11 +7797,11 @@
       "tick": 278,
       "lane": "Right",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1339,
+      "score": 1279,
       "distance": 278,
-      "responseTimeUs": 137,
+      "responseTimeUs": 74,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7823,13 +7823,13 @@
     },
     {
       "tick": 279,
-      "lane": "Right",
+      "lane": "Center",
       "stance": "Running",
-      "action": "MoveLeft",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1340,
+      "score": 1280,
       "distance": 279,
-      "responseTimeUs": 108,
+      "responseTimeUs": 117,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7855,9 +7855,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1341,
+      "score": 1281,
       "distance": 280,
-      "responseTimeUs": 138,
+      "responseTimeUs": 91,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7883,9 +7883,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1342,
+      "score": 1282,
       "distance": 281,
-      "responseTimeUs": 105,
+      "responseTimeUs": 111,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7911,9 +7911,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1343,
+      "score": 1283,
       "distance": 282,
-      "responseTimeUs": 143,
+      "responseTimeUs": 80,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7939,9 +7939,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1344,
+      "score": 1284,
       "distance": 283,
-      "responseTimeUs": 138,
+      "responseTimeUs": 95,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7967,9 +7967,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1345,
+      "score": 1285,
       "distance": 284,
-      "responseTimeUs": 112,
+      "responseTimeUs": 83,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -7993,11 +7993,11 @@
       "tick": 285,
       "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveRight",
       "alive": true,
-      "score": 1346,
+      "score": 1286,
       "distance": 285,
-      "responseTimeUs": 130,
+      "responseTimeUs": 85,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8019,13 +8019,13 @@
     },
     {
       "tick": 286,
-      "lane": "Center",
+      "lane": "Right",
       "stance": "Running",
-      "action": "MoveRight",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1347,
+      "score": 1287,
       "distance": 286,
-      "responseTimeUs": 118,
+      "responseTimeUs": 86,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8047,13 +8047,13 @@
     },
     {
       "tick": 287,
-      "lane": "Right",
+      "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "Jump",
       "alive": true,
-      "score": 1348,
+      "score": 1288,
       "distance": 287,
-      "responseTimeUs": 98,
+      "responseTimeUs": 86,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8075,13 +8075,13 @@
     },
     {
       "tick": 288,
-      "lane": "Right",
-      "stance": "Running",
-      "action": "Jump",
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1349,
+      "score": 1289,
       "distance": 288,
-      "responseTimeUs": 105,
+      "responseTimeUs": 73,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8103,13 +8103,13 @@
     },
     {
       "tick": 289,
-      "lane": "Right",
-      "stance": "Jumping",
+      "lane": "Center",
+      "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1350,
+      "score": 1290,
       "distance": 289,
-      "responseTimeUs": 101,
+      "responseTimeUs": 83,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8131,13 +8131,13 @@
     },
     {
       "tick": 290,
-      "lane": "Right",
+      "lane": "Center",
       "stance": "Running",
-      "action": "MoveLeft",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1381,
+      "score": 1291,
       "distance": 290,
-      "responseTimeUs": 93,
+      "responseTimeUs": 78,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8161,11 +8161,11 @@
       "tick": 291,
       "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1382,
+      "score": 1292,
       "distance": 291,
-      "responseTimeUs": 101,
+      "responseTimeUs": 75,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8187,13 +8187,13 @@
     },
     {
       "tick": 292,
-      "lane": "Center",
+      "lane": "Left",
       "stance": "Running",
-      "action": "MoveRight",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1383,
+      "score": 1293,
       "distance": 292,
-      "responseTimeUs": 102,
+      "responseTimeUs": 76,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8215,13 +8215,13 @@
     },
     {
       "tick": 293,
-      "lane": "Right",
+      "lane": "Left",
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1384,
+      "score": 1294,
       "distance": 293,
-      "responseTimeUs": 118,
+      "responseTimeUs": 80,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8243,13 +8243,13 @@
     },
     {
       "tick": 294,
-      "lane": "Right",
+      "lane": "Left",
       "stance": "Running",
-      "action": "Jump",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1415,
+      "score": 1295,
       "distance": 294,
-      "responseTimeUs": 130,
+      "responseTimeUs": 78,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8271,13 +8271,13 @@
     },
     {
       "tick": 295,
-      "lane": "Right",
-      "stance": "Jumping",
-      "action": "KeepRunning",
+      "lane": "Left",
+      "stance": "Running",
+      "action": "MoveRight",
       "alive": true,
-      "score": 1416,
+      "score": 1316,
       "distance": 295,
-      "responseTimeUs": 124,
+      "responseTimeUs": 85,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8299,13 +8299,13 @@
     },
     {
       "tick": 296,
-      "lane": "Right",
+      "lane": "Center",
       "stance": "Running",
-      "action": "MoveLeft",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1417,
+      "score": 1317,
       "distance": 296,
-      "responseTimeUs": 111,
+      "responseTimeUs": 77,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8331,9 +8331,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1418,
+      "score": 1318,
       "distance": 297,
-      "responseTimeUs": 99,
+      "responseTimeUs": 109,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8357,11 +8357,11 @@
       "tick": 298,
       "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveRight",
       "alive": true,
-      "score": 1419,
+      "score": 1319,
       "distance": 298,
-      "responseTimeUs": 94,
+      "responseTimeUs": 86,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8383,13 +8383,13 @@
     },
     {
       "tick": 299,
-      "lane": "Center",
+      "lane": "Right",
       "stance": "Running",
-      "action": "MoveRight",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1420,
+      "score": 1320,
       "distance": 299,
-      "responseTimeUs": 97,
+      "responseTimeUs": 91,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8415,9 +8415,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1421,
+      "score": 1321,
       "distance": 300,
-      "responseTimeUs": 96,
+      "responseTimeUs": 80,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8443,9 +8443,9 @@
       "stance": "Running",
       "action": "MoveLeft",
       "alive": true,
-      "score": 1422,
+      "score": 1322,
       "distance": 301,
-      "responseTimeUs": 93,
+      "responseTimeUs": 76,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8471,9 +8471,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1423,
+      "score": 1323,
       "distance": 302,
-      "responseTimeUs": 88,
+      "responseTimeUs": 78,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8499,9 +8499,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1424,
+      "score": 1324,
       "distance": 303,
-      "responseTimeUs": 120,
+      "responseTimeUs": 77,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8527,9 +8527,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1425,
+      "score": 1325,
       "distance": 304,
-      "responseTimeUs": 102,
+      "responseTimeUs": 76,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8555,9 +8555,9 @@
       "stance": "Running",
       "action": "Jump",
       "alive": true,
-      "score": 1426,
+      "score": 1326,
       "distance": 305,
-      "responseTimeUs": 115,
+      "responseTimeUs": 90,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8583,9 +8583,9 @@
       "stance": "Jumping",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1427,
+      "score": 1327,
       "distance": 306,
-      "responseTimeUs": 105,
+      "responseTimeUs": 107,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8611,9 +8611,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1428,
+      "score": 1328,
       "distance": 307,
-      "responseTimeUs": 99,
+      "responseTimeUs": 73,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8639,9 +8639,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1429,
+      "score": 1329,
       "distance": 308,
-      "responseTimeUs": 185,
+      "responseTimeUs": 75,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8667,9 +8667,9 @@
       "stance": "Running",
       "action": "MoveLeft",
       "alive": true,
-      "score": 1430,
+      "score": 1330,
       "distance": 309,
-      "responseTimeUs": 145,
+      "responseTimeUs": 90,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8695,9 +8695,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1431,
+      "score": 1331,
       "distance": 310,
-      "responseTimeUs": 143,
+      "responseTimeUs": 108,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8723,9 +8723,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1432,
+      "score": 1332,
       "distance": 311,
-      "responseTimeUs": 90,
+      "responseTimeUs": 64,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8751,9 +8751,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1443,
+      "score": 1343,
       "distance": 312,
-      "responseTimeUs": 73,
+      "responseTimeUs": 57,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8779,9 +8779,9 @@
       "stance": "Running",
       "action": "MoveRight",
       "alive": true,
-      "score": 1444,
+      "score": 1344,
       "distance": 313,
-      "responseTimeUs": 75,
+      "responseTimeUs": 87,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8807,9 +8807,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1445,
+      "score": 1345,
       "distance": 314,
-      "responseTimeUs": 76,
+      "responseTimeUs": 52,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8835,9 +8835,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1446,
+      "score": 1346,
       "distance": 315,
-      "responseTimeUs": 63,
+      "responseTimeUs": 41,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8863,9 +8863,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1447,
+      "score": 1347,
       "distance": 316,
-      "responseTimeUs": 58,
+      "responseTimeUs": 48,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8891,9 +8891,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1468,
+      "score": 1368,
       "distance": 317,
-      "responseTimeUs": 54,
+      "responseTimeUs": 41,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8919,9 +8919,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1469,
+      "score": 1369,
       "distance": 318,
-      "responseTimeUs": 64,
+      "responseTimeUs": 45,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8945,11 +8945,11 @@
       "tick": 319,
       "lane": "Center",
       "stance": "Running",
-      "action": "MoveRight",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1480,
+      "score": 1380,
       "distance": 319,
-      "responseTimeUs": 76,
+      "responseTimeUs": 71,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8971,13 +8971,13 @@
     },
     {
       "tick": 320,
-      "lane": "Right",
+      "lane": "Left",
       "stance": "Running",
-      "action": "Jump",
+      "action": "MoveRight",
       "alive": true,
-      "score": 1481,
+      "score": 1381,
       "distance": 320,
-      "responseTimeUs": 57,
+      "responseTimeUs": 58,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -8999,13 +8999,13 @@
     },
     {
       "tick": 321,
-      "lane": "Right",
-      "stance": "Jumping",
+      "lane": "Center",
+      "stance": "Running",
       "action": "Jump",
       "alive": true,
-      "score": 1502,
+      "score": 1382,
       "distance": 321,
-      "responseTimeUs": 59,
+      "responseTimeUs": 43,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9027,13 +9027,13 @@
     },
     {
       "tick": 322,
-      "lane": "Right",
+      "lane": "Center",
       "stance": "Jumping",
-      "action": "KeepRunning",
+      "action": "MoveRight",
       "alive": true,
-      "score": 1503,
+      "score": 1383,
       "distance": 322,
-      "responseTimeUs": 67,
+      "responseTimeUs": 50,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9059,9 +9059,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1504,
+      "score": 1384,
       "distance": 323,
-      "responseTimeUs": 58,
+      "responseTimeUs": 74,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9085,11 +9085,11 @@
       "tick": 324,
       "lane": "Right",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1505,
+      "score": 1385,
       "distance": 324,
-      "responseTimeUs": 66,
+      "responseTimeUs": 46,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9111,13 +9111,13 @@
     },
     {
       "tick": 325,
-      "lane": "Right",
+      "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1516,
+      "score": 1386,
       "distance": 325,
-      "responseTimeUs": 74,
+      "responseTimeUs": 44,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9139,13 +9139,13 @@
     },
     {
       "tick": 326,
-      "lane": "Right",
+      "lane": "Left",
       "stance": "Running",
-      "action": "Jump",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1517,
+      "score": 1387,
       "distance": 326,
-      "responseTimeUs": 48,
+      "responseTimeUs": 42,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9167,13 +9167,13 @@
     },
     {
       "tick": 327,
-      "lane": "Right",
-      "stance": "Jumping",
-      "action": "Jump",
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1518,
+      "score": 1388,
       "distance": 327,
-      "responseTimeUs": 53,
+      "responseTimeUs": 39,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9195,13 +9195,13 @@
     },
     {
       "tick": 328,
-      "lane": "Right",
-      "stance": "Jumping",
-      "action": "KeepRunning",
+      "lane": "Left",
+      "stance": "Running",
+      "action": "Jump",
       "alive": true,
-      "score": 1519,
+      "score": 1389,
       "distance": 328,
-      "responseTimeUs": 64,
+      "responseTimeUs": 56,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9223,13 +9223,13 @@
     },
     {
       "tick": 329,
-      "lane": "Right",
-      "stance": "Running",
-      "action": "MoveLeft",
+      "lane": "Left",
+      "stance": "Jumping",
+      "action": "MoveRight",
       "alive": true,
-      "score": 1520,
+      "score": 1400,
       "distance": 329,
-      "responseTimeUs": 63,
+      "responseTimeUs": 48,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9255,9 +9255,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1521,
+      "score": 1401,
       "distance": 330,
-      "responseTimeUs": 51,
+      "responseTimeUs": 67,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9283,9 +9283,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1522,
+      "score": 1402,
       "distance": 331,
-      "responseTimeUs": 48,
+      "responseTimeUs": 40,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9311,9 +9311,9 @@
       "stance": "Running",
       "action": "Jump",
       "alive": true,
-      "score": 1543,
+      "score": 1423,
       "distance": 332,
-      "responseTimeUs": 56,
+      "responseTimeUs": 55,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9339,9 +9339,9 @@
       "stance": "Jumping",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1544,
+      "score": 1424,
       "distance": 333,
-      "responseTimeUs": 53,
+      "responseTimeUs": 48,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9367,9 +9367,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1545,
+      "score": 1425,
       "distance": 334,
-      "responseTimeUs": 62,
+      "responseTimeUs": 60,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9395,9 +9395,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1546,
+      "score": 1426,
       "distance": 335,
-      "responseTimeUs": 49,
+      "responseTimeUs": 40,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9423,9 +9423,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1547,
+      "score": 1427,
       "distance": 336,
-      "responseTimeUs": 64,
+      "responseTimeUs": 47,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9449,11 +9449,11 @@
       "tick": 337,
       "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveRight",
       "alive": true,
-      "score": 1548,
+      "score": 1428,
       "distance": 337,
-      "responseTimeUs": 62,
+      "responseTimeUs": 61,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9475,14 +9475,14 @@
     },
     {
       "tick": 338,
-      "lane": "Center",
+      "lane": "Right",
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1549,
+      "score": 1429,
       "distance": 338,
-      "responseTimeUs": 148,
-      "timedOut": true,
+      "responseTimeUs": 46,
+      "timedOut": false,
       "slice": {
         "Left": {
           "Low": "Empty",
@@ -9503,13 +9503,13 @@
     },
     {
       "tick": 339,
-      "lane": "Center",
+      "lane": "Right",
       "stance": "Running",
-      "action": "Jump",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1550,
+      "score": 1430,
       "distance": 339,
-      "responseTimeUs": 67,
+      "responseTimeUs": 55,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9531,13 +9531,13 @@
     },
     {
       "tick": 340,
-      "lane": "Center",
-      "stance": "Jumping",
-      "action": "KeepRunning",
+      "lane": "Right",
+      "stance": "Running",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1551,
+      "score": 1431,
       "distance": 340,
-      "responseTimeUs": 62,
+      "responseTimeUs": 56,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9561,11 +9561,11 @@
       "tick": 341,
       "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1552,
+      "score": 1432,
       "distance": 341,
-      "responseTimeUs": 73,
+      "responseTimeUs": 44,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9587,13 +9587,13 @@
     },
     {
       "tick": 342,
-      "lane": "Center",
+      "lane": "Left",
       "stance": "Running",
-      "action": "MoveLeft",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1553,
+      "score": 1433,
       "distance": 342,
-      "responseTimeUs": 50,
+      "responseTimeUs": 56,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9619,9 +9619,9 @@
       "stance": "Running",
       "action": "Jump",
       "alive": true,
-      "score": 1554,
+      "score": 1434,
       "distance": 343,
-      "responseTimeUs": 61,
+      "responseTimeUs": 52,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9645,11 +9645,11 @@
       "tick": 344,
       "lane": "Left",
       "stance": "Jumping",
-      "action": "KeepRunning",
+      "action": "MoveRight",
       "alive": true,
-      "score": 1585,
+      "score": 1465,
       "distance": 344,
-      "responseTimeUs": 59,
+      "responseTimeUs": 45,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9671,13 +9671,13 @@
     },
     {
       "tick": 345,
-      "lane": "Left",
+      "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "Jump",
       "alive": true,
-      "score": 1586,
+      "score": 1466,
       "distance": 345,
-      "responseTimeUs": 50,
+      "responseTimeUs": 39,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9699,13 +9699,13 @@
     },
     {
       "tick": 346,
-      "lane": "Left",
-      "stance": "Running",
-      "action": "MoveRight",
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1587,
+      "score": 1467,
       "distance": 346,
-      "responseTimeUs": 44,
+      "responseTimeUs": 54,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9731,9 +9731,9 @@
       "stance": "Running",
       "action": "Jump",
       "alive": true,
-      "score": 1588,
+      "score": 1468,
       "distance": 347,
-      "responseTimeUs": 64,
+      "responseTimeUs": 66,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9757,11 +9757,11 @@
       "tick": 348,
       "lane": "Center",
       "stance": "Jumping",
-      "action": "KeepRunning",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1589,
+      "score": 1469,
       "distance": 348,
-      "responseTimeUs": 65,
+      "responseTimeUs": 58,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9783,13 +9783,13 @@
     },
     {
       "tick": 349,
-      "lane": "Center",
+      "lane": "Left",
       "stance": "Running",
-      "action": "MoveLeft",
+      "action": "MoveRight",
       "alive": true,
-      "score": 1590,
+      "score": 1470,
       "distance": 349,
-      "responseTimeUs": 68,
+      "responseTimeUs": 55,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9811,13 +9811,13 @@
     },
     {
       "tick": 350,
-      "lane": "Left",
+      "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "Jump",
       "alive": true,
-      "score": 1591,
+      "score": 1471,
       "distance": 350,
-      "responseTimeUs": 68,
+      "responseTimeUs": 49,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9839,13 +9839,13 @@
     },
     {
       "tick": 351,
-      "lane": "Left",
-      "stance": "Running",
+      "lane": "Center",
+      "stance": "Jumping",
       "action": "MoveRight",
       "alive": true,
-      "score": 1592,
+      "score": 1472,
       "distance": 351,
-      "responseTimeUs": 59,
+      "responseTimeUs": 38,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9867,13 +9867,13 @@
     },
     {
       "tick": 352,
-      "lane": "Center",
+      "lane": "Right",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1593,
+      "score": 1473,
       "distance": 352,
-      "responseTimeUs": 75,
+      "responseTimeUs": 58,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9899,9 +9899,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1594,
+      "score": 1474,
       "distance": 353,
-      "responseTimeUs": 78,
+      "responseTimeUs": 44,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9927,9 +9927,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1595,
+      "score": 1475,
       "distance": 354,
-      "responseTimeUs": 50,
+      "responseTimeUs": 41,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9955,9 +9955,9 @@
       "stance": "Running",
       "action": "MoveLeft",
       "alive": true,
-      "score": 1596,
+      "score": 1476,
       "distance": 355,
-      "responseTimeUs": 77,
+      "responseTimeUs": 50,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -9983,9 +9983,9 @@
       "stance": "Running",
       "action": "MoveRight",
       "alive": true,
-      "score": 1627,
+      "score": 1507,
       "distance": 356,
-      "responseTimeUs": 65,
+      "responseTimeUs": 44,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10011,9 +10011,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1628,
+      "score": 1508,
       "distance": 357,
-      "responseTimeUs": 66,
+      "responseTimeUs": 38,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10039,9 +10039,9 @@
       "stance": "Running",
       "action": "Jump",
       "alive": true,
-      "score": 1629,
+      "score": 1509,
       "distance": 358,
-      "responseTimeUs": 74,
+      "responseTimeUs": 38,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10065,11 +10065,11 @@
       "tick": 359,
       "lane": "Center",
       "stance": "Jumping",
-      "action": "KeepRunning",
+      "action": "MoveRight",
       "alive": true,
-      "score": 1650,
+      "score": 1530,
       "distance": 359,
-      "responseTimeUs": 65,
+      "responseTimeUs": 35,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10091,13 +10091,13 @@
     },
     {
       "tick": 360,
-      "lane": "Center",
+      "lane": "Right",
       "stance": "Running",
-      "action": "MoveRight",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1651,
+      "score": 1531,
       "distance": 360,
-      "responseTimeUs": 62,
+      "responseTimeUs": 44,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10119,14 +10119,14 @@
     },
     {
       "tick": 361,
-      "lane": "Right",
+      "lane": "Center",
       "stance": "Running",
-      "action": "KeepRunning",
+      "action": "Jump",
       "alive": true,
-      "score": 1652,
+      "score": 1532,
       "distance": 361,
-      "responseTimeUs": 80,
-      "timedOut": true,
+      "responseTimeUs": 40,
+      "timedOut": false,
       "slice": {
         "Left": {
           "Low": "Obstacle",
@@ -10147,13 +10147,13 @@
     },
     {
       "tick": 362,
-      "lane": "Right",
-      "stance": "Running",
-      "action": "MoveLeft",
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1653,
+      "score": 1533,
       "distance": 362,
-      "responseTimeUs": 70,
+      "responseTimeUs": 47,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10179,9 +10179,9 @@
       "stance": "Running",
       "action": "MoveLeft",
       "alive": true,
-      "score": 1664,
+      "score": 1544,
       "distance": 363,
-      "responseTimeUs": 64,
+      "responseTimeUs": 43,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10207,9 +10207,9 @@
       "stance": "Running",
       "action": "Jump",
       "alive": true,
-      "score": 1665,
+      "score": 1545,
       "distance": 364,
-      "responseTimeUs": 53,
+      "responseTimeUs": 58,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10235,9 +10235,9 @@
       "stance": "Jumping",
       "action": "Jump",
       "alive": true,
-      "score": 1676,
+      "score": 1556,
       "distance": 365,
-      "responseTimeUs": 49,
+      "responseTimeUs": 66,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10263,9 +10263,9 @@
       "stance": "Jumping",
       "action": "MoveRight",
       "alive": true,
-      "score": 1677,
+      "score": 1557,
       "distance": 366,
-      "responseTimeUs": 64,
+      "responseTimeUs": 65,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10291,10 +10291,10 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1678,
+      "score": 1558,
       "distance": 367,
-      "responseTimeUs": 70,
-      "timedOut": true,
+      "responseTimeUs": 46,
+      "timedOut": false,
       "slice": {
         "Left": {
           "Low": "Empty",
@@ -10319,9 +10319,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1679,
+      "score": 1559,
       "distance": 368,
-      "responseTimeUs": 59,
+      "responseTimeUs": 52,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10347,10 +10347,10 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1680,
+      "score": 1560,
       "distance": 369,
-      "responseTimeUs": 70,
-      "timedOut": true,
+      "responseTimeUs": 48,
+      "timedOut": false,
       "slice": {
         "Left": {
           "Low": "Empty",
@@ -10375,9 +10375,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1711,
+      "score": 1591,
       "distance": 370,
-      "responseTimeUs": 60,
+      "responseTimeUs": 43,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10403,9 +10403,9 @@
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1712,
+      "score": 1592,
       "distance": 371,
-      "responseTimeUs": 52,
+      "responseTimeUs": 56,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10429,11 +10429,11 @@
       "tick": 372,
       "lane": "Center",
       "stance": "Running",
-      "action": "Jump",
+      "action": "MoveLeft",
       "alive": true,
-      "score": 1723,
+      "score": 1603,
       "distance": 372,
-      "responseTimeUs": 51,
+      "responseTimeUs": 52,
       "timedOut": false,
       "slice": {
         "Left": {
@@ -10455,14 +10455,14 @@
     },
     {
       "tick": 373,
-      "lane": "Center",
-      "stance": "Jumping",
+      "lane": "Left",
+      "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1744,
+      "score": 1604,
       "distance": 373,
-      "responseTimeUs": 69,
-      "timedOut": true,
+      "responseTimeUs": 49,
+      "timedOut": false,
       "slice": {
         "Left": {
           "Low": "Empty",
@@ -10483,11 +10483,11 @@
     },
     {
       "tick": 374,
-      "lane": "Center",
+      "lane": "Left",
       "stance": "Running",
-      "action": "Jump",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1745,
+      "score": 1605,
       "distance": 374,
       "responseTimeUs": 50,
       "timedOut": false,
@@ -10511,13 +10511,13 @@
     },
     {
       "tick": 375,
-      "lane": "Center",
-      "stance": "Jumping",
+      "lane": "Left",
+      "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1746,
+      "score": 1606,
       "distance": 375,
-      "responseTimeUs": 66,
+      "responseTimeUs": 65,
       "timedOut": true,
       "slice": {
         "Left": {
@@ -10539,13 +10539,13 @@
     },
     {
       "tick": 376,
-      "lane": "Center",
+      "lane": "Left",
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1747,
+      "score": 1607,
       "distance": 376,
-      "responseTimeUs": 59,
+      "responseTimeUs": 54,
       "timedOut": true,
       "slice": {
         "Left": {
@@ -10567,13 +10567,13 @@
     },
     {
       "tick": 377,
-      "lane": "Center",
+      "lane": "Left",
       "stance": "Running",
       "action": "KeepRunning",
       "alive": true,
-      "score": 1748,
+      "score": 1608,
       "distance": 377,
-      "responseTimeUs": 67,
+      "responseTimeUs": 55,
       "timedOut": true,
       "slice": {
         "Left": {
@@ -10595,14 +10595,14 @@
     },
     {
       "tick": 378,
-      "lane": "Center",
+      "lane": "Left",
       "stance": "Running",
-      "action": "MoveRight",
+      "action": "KeepRunning",
       "alive": true,
-      "score": 1749,
+      "score": 1609,
       "distance": 378,
-      "responseTimeUs": 48,
-      "timedOut": false,
+      "responseTimeUs": 64,
+      "timedOut": true,
       "slice": {
         "Left": {
           "Low": "Empty",
@@ -10623,130 +10623,18 @@
     },
     {
       "tick": 379,
-      "lane": "Right",
-      "stance": "Running",
-      "action": "KeepRunning",
-      "alive": true,
-      "score": 1750,
-      "distance": 379,
-      "responseTimeUs": 58,
-      "timedOut": true,
-      "slice": {
-        "Left": {
-          "Low": "Empty",
-          "Mid": "Obstacle",
-          "High": "Empty"
-        },
-        "Center": {
-          "Low": "Empty",
-          "Mid": "Empty",
-          "High": "Empty"
-        },
-        "Right": {
-          "Low": "Empty",
-          "Mid": "Empty",
-          "High": "Empty"
-        }
-      }
-    },
-    {
-      "tick": 380,
-      "lane": "Right",
-      "stance": "Running",
-      "action": "KeepRunning",
-      "alive": true,
-      "score": 1781,
-      "distance": 380,
-      "responseTimeUs": 49,
-      "timedOut": false,
-      "slice": {
-        "Left": {
-          "Low": "Empty",
-          "Mid": "Obstacle",
-          "High": "Empty"
-        },
-        "Center": {
-          "Low": "Obstacle",
-          "Mid": "Obstacle",
-          "High": "Empty"
-        },
-        "Right": {
-          "Low": {"Coin": 30},
-          "Mid": "Empty",
-          "High": "Empty"
-        }
-      }
-    },
-    {
-      "tick": 381,
-      "lane": "Right",
-      "stance": "Running",
-      "action": "KeepRunning",
-      "alive": true,
-      "score": 1782,
-      "distance": 381,
-      "responseTimeUs": 74,
-      "timedOut": true,
-      "slice": {
-        "Left": {
-          "Low": {"Coin": 20},
-          "Mid": "Obstacle",
-          "High": "Empty"
-        },
-        "Center": {
-          "Low": "Empty",
-          "Mid": "Obstacle",
-          "High": "Empty"
-        },
-        "Right": {
-          "Low": "Empty",
-          "Mid": "Empty",
-          "High": "Empty"
-        }
-      }
-    },
-    {
-      "tick": 382,
-      "lane": "Right",
-      "stance": "Running",
-      "action": "KeepRunning",
-      "alive": true,
-      "score": 1783,
-      "distance": 382,
-      "responseTimeUs": 58,
-      "timedOut": true,
-      "slice": {
-        "Left": {
-          "Low": "Empty",
-          "Mid": "Empty",
-          "High": "Empty"
-        },
-        "Center": {
-          "Low": "Empty",
-          "Mid": "Empty",
-          "High": "Empty"
-        },
-        "Right": {
-          "Low": "Empty",
-          "Mid": "Empty",
-          "High": "Empty"
-        }
-      }
-    },
-    {
-      "tick": 383,
-      "lane": "Right",
+      "lane": "Left",
       "stance": "Running",
       "action": "KeepRunning",
       "alive": false,
-      "score": 1783,
-      "distance": 383,
+      "score": 1609,
+      "distance": 379,
       "responseTimeUs": 0,
       "timedOut": false,
       "slice": {
         "Left": {
           "Low": "Empty",
-          "Mid": "Empty",
+          "Mid": "Obstacle",
           "High": "Empty"
         },
         "Center": {
@@ -10755,8 +10643,8 @@
           "High": "Empty"
         },
         "Right": {
-          "Low": {"Coin": 30},
-          "Mid": "Obstacle",
+          "Low": "Empty",
+          "Mid": "Empty",
           "High": "Empty"
         }
       }
