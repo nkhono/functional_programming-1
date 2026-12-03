@@ -3,34 +3,52 @@ package runner.bots
 import runner.*
 
 /**
- * Ансамблевий автопілот, який ухвалює рішення за мажоритарним правилом (Majority Voting).
+ * Ансамбль MISD з виправленими пастками стартового шаблону.
  *
- * Опитує трьох ботів (GreedyBot, ReflexBot, StrategicBot).
- * Якщо хоча б 2 боти проголосували за одну й ту саму дію — обирається вона.
- * Якщо голоси розділилися порівну (1:1:1) — обирається пріоритетна дія першого бота.
+ * 1. Safety Veto: голоси, що гарантовано ведуть до зіткнення на найближчому зрізі,
+ *    відкидаються ДО підрахунку (раніше два "самогубні" голоси могли перебити безпечний).
+ * 2. Нічия 1:1:1: пріоритет безпечних алгоритмів - StrategicBot, потім ReflexBot, потім GreedyBot
+ *    (раніше вигравав перший у списку, тобто Greedy).
  */
-class MajorityBot(val bots: List[CyberBot]) extends CyberBot:
+class MajorityBot(greedy: CyberBot, reflex: CyberBot, strategic: StrategicBot) extends CyberBot:
 
-  def this(seed: Long = 2026L) = this(List(
+  def this(seed: Long = 2026L) = this(
     new GreedyBot(seed + 101L),
     new ReflexBot(seed + 202L),
     new StrategicBot(seed + 303L)
-  ))
+  )
 
   override def name: String = "MajorityEnsembleBot"
 
   override def decide(observation: Observation): Action =
-    val votes = bots.map(_.decide(observation))
+    val analysis = strategic.analyze(observation)
+    val strategicVote = strategic.best(analysis)
+    // Backpressure: при малому бюджеті голосування не проводимо - лише стратег.
+    // Інакше на короткому горизонті два "короткозорі" голоси могли б перебити безпечне рішення,
+    // а опитування ще двох ботів лише з'їдає бюджет.
+    if observation.timeBudgetNanos < MajorityBot.FastPathNanos then strategicVote
+    else vote(observation, analysis, strategicVote)
 
-    // Підрахунок голосів
-    val grouped = votes.groupBy(identity).view.mapValues(_.size).toMap
+  private def vote(observation: Observation, analysis: List[(Action, StrategicBot.Score)], strategicVote: Action): Action =
+    // Порядок = пріоритет у тай-брейку
+    val ranked: List[Action] =
+      List(strategicVote, reflex.decide(observation), greedy.decide(observation))
 
-    // Знаходимо дію з максимальною кількістю голосів
-    val (winnerAction, maxVotes) = grouped.maxBy(_._2)
+    // Safety Veto до голосування: (а) гарантоване зіткнення на t+1 (б) дії, що за графом досяжності
+    // вкорочують життя (пастки t+1 -> t+2), бо зрізи t+2.. видно в observation.upcoming
+    val viable = strategic.viable(analysis)
+    val allowed = observation.upcoming.headOption match
+      case Some(next) =>
+        ranked.filter(a => Physics.isSafe(observation.hero, a, next) && viable.contains(a))
+      case None => ranked
 
-    if maxVotes >= 2 then
-      // Мажоритарна перемога (2:1 або 3:0)
-      winnerAction
+    if allowed.isEmpty then strategicVote // усі вето: довіряємо стратегу
     else
-      // Нічия (1:1:1) — обираємо голос першого бота
-      votes.headOption.getOrElse(Action.KeepRunning)
+      val counts = allowed.groupBy(identity).view.mapValues(_.size).toMap
+      val maxVotes = counts.values.max
+      // allowed зберігає порядок пріоритету, тож find бере найпріоритетнішу з лідерів
+      allowed.find(a => counts(a) == maxVotes).get
+
+object MajorityBot:
+  /** Нижче цього бюджету - швидкий шлях без голосування. */
+  val FastPathNanos: Long = 200_000L
